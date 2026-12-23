@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catering | Bean & Bloom Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">Bean <span>&</span> Bloom</a>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="catering-booking.html">Catering</a>
+        <a href="merch.html">Merch</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">LET'S CELEBRATE TOGETHER</p>
+        <h1>Make it a café occasion.</h1>
+        <p>Small gatherings, special moments and delicious catering.</p>
+    </section>
+
+    <section class="section split-section">
+
+        <div>
+            <p class="eyebrow">CATERING & PRIVATE BOOKINGS</p>
+            <h2>Good food makes good company.</h2>
+
+            <p>Planning a birthday, team get-together or family celebration? Tell us a little about your event and our team can discuss suitable options.</p>
+
+            <ul class="check-list">
+                <li>Freshly prepared café favourites</li>
+                <li>Options for groups and gatherings</li>
+                <li>Friendly help with your event details</li>
+            </ul>
+        </div>
+
+        <form class="booking-form"
+              action="mailto:hello@beanandbloom.example"
+              method="post"
+              enctype="text/plain">
+
+            <h2>Send an enquiry</h2>
+
+            <p class="muted">
+                Tell us about your plans and we'll be happy to hear from you.
+            </p>
+
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="Name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="Email"
+                   placeholder="you@example.com" required>
+
+            <label for="event">Type of event</label>
+            <select id="event" name="Event type">
+                <option>Private booking</option>
+                <option>Catering</option>
+                <option>Birthday</option>
+                <option>Business gathering</option>
+                <option>Other</option>
+            </select>
+
+            <label for="date">Preferred date</label>
+            <input type="date" id="date" name="Preferred date">
+
+            <label for="guests">Number of guests</label>
+            <input type="number" id="guests"
+                   name="Number of guests" min="1"
+                   placeholder="e.g. 20">
+
+            <label for="message">Tell us more</label>
+            <textarea id="message" name="Message"
+                      rows="4"
+                      placeholder="Share your plans..."></textarea>
+
+            <button class="button" type="submit">
+                Send enquiry
+            </button>
+
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <a class="logo" href="index.html">Bean <span>&</span> Bloom</a>
+    <p class="social-contact">
+        <a href="https://www.instagram.com/Bean%26Bloom.co/" target="_blank" rel="noopener noreferrer">@Bean&amp;Bloom.co</a>
+        <span>|</span>
+        <a href="tel:03324517528">03324517528</a>
+    </p>
+    <p>© 2026 Bean & Bloom Café</p>
+</footer>
+
+</body>
+</html>
